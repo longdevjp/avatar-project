@@ -1,0 +1,1152 @@
+2025-02-19 18:29:45 - xu load :1416498
+2025-02-19 18:29:45 - luong load :12098
+2025-02-19 18:29:45 - xu load :1416498
+2025-02-19 18:29:45 - luong load :12098
+2025-02-19 18:30:09 - xu load :1416498
+2025-02-19 18:30:09 - luong load :12098
+2025-02-19 18:30:09 - xu load :1416498
+2025-02-19 18:30:09 - luong load :12098
+2025-02-19 18:30:10 - xu load :1416498
+2025-02-19 18:30:10 - luong load :12098
+2025-02-19 18:30:10 - xu load :1416498
+2025-02-19 18:30:10 - luong load :12098
+2025-02-19 18:30:11 - xu load :1416498
+2025-02-19 18:30:11 - luong load :12098
+2025-02-19 18:30:11 - xu load :1416498
+2025-02-19 18:30:11 - luong load :12098
+2025-02-19 18:30:32 - xu load :1416498
+2025-02-19 18:30:32 - luong load :12098
+2025-02-19 18:30:32 - xu load :1416498
+2025-02-19 18:30:32 - luong load :12098
+2025-02-19 18:35:32 - xu load :1416498
+2025-02-19 18:35:32 - luong load :12098
+2025-11-01 19:52:59 - xu load :1416498
+2025-11-01 19:52:59 - luong load :12098
+2025-11-01 19:53:03 - xu load :1416498
+2025-11-01 19:53:03 - luong load :12098
+2025-11-01 19:55:35 - xu load :1416498
+2025-11-01 19:55:35 - luong load :12098
+2025-11-01 19:57:49 - xu load :1416498
+2025-11-01 19:57:49 - luong load :12098
+2025-11-01 20:07:41 - xu load :1416498
+2025-11-01 20:07:41 - luong load :12098
+2025-11-01 20:18:47 - xu load :1416498
+2025-11-01 20:18:47 - luong load :12098
+2025-11-01 20:32:20 - xu load :1416498
+2025-11-01 20:32:20 - luong load :12098
+2025-11-01 20:32:26 - xu load :1416498
+2025-11-01 20:32:26 - luong load :12098
+2025-11-01 20:33:20 - xu load :1416498
+2025-11-01 20:33:20 - luong load :12098
+2025-11-01 20:33:28 - xu load :1416498
+2025-11-01 20:33:28 - luong load :12098
+2025-11-01 20:39:04 - xu load :1416498
+2025-11-01 20:39:04 - luong load :12098
+2025-11-01 20:42:42 - xu load :1416498
+2025-11-01 20:42:42 - luong load :12098
+2025-11-01 20:47:45 - xu load :1416498
+2025-11-01 20:47:45 - luong load :12098
+2025-11-01 20:47:48 - xu load :1416498
+2025-11-01 20:47:48 - luong load :12098
+2025-11-01 20:57:18 - xu load :1416498
+2025-11-01 20:57:18 - luong load :12098
+2025-11-01 20:57:27 - xu load :1416498
+2025-11-01 20:57:27 - luong load :12098
+2025-11-01 21:13:22 - xu load :1416498
+2025-11-01 21:13:22 - luong load :12098
+2025-11-01 21:14:57 - xu load :1416498
+2025-11-01 21:14:57 - luong load :12098
+2025-11-01 21:18:27 - xu load :1416498
+2025-11-01 21:18:27 - luong load :12098
+2025-11-01 21:25:48 - xu load :1416498
+2025-11-01 21:25:48 - luong load :12098
+2025-11-01 21:27:53 - xu load :1416498
+2025-11-01 21:27:53 - luong load :12098
+2025-11-01 21:30:32 - xu load :1416498
+2025-11-01 21:30:32 - luong load :12098
+2025-11-01 21:38:19 - xu load :1416498
+2025-11-01 21:38:19 - luong load :12098
+2025-11-01 21:53:50 - xu load :1416498
+2025-11-01 21:53:50 - luong load :12098
+2025-11-01 21:54:27 - xu load :1416498
+2025-11-01 21:54:27 - luong load :12098
+2025-11-01 22:09:09 - xu load :1416498
+2025-11-01 22:09:09 - luong load :12098
+2025-11-01 22:09:41 - xu load :1416498
+2025-11-01 22:09:41 - luong load :12098
+2025-11-01 22:43:33 - xu load :1416498
+2025-11-01 22:43:33 - luong load :12098
+2025-11-01 22:55:22 - xu load :1416498
+2025-11-01 22:55:22 - luong load :12098
+2025-11-01 22:55:34 - xu load :1416498
+2025-11-01 22:55:34 - luong load :12098
+2025-11-01 22:56:02 - xu load :1416498
+2025-11-01 22:56:02 - luong load :12098
+2025-11-01 23:05:56 - xu load :1416498
+2025-11-01 23:05:56 - luong load :12098
+2025-11-01 23:09:28 - xu load :1416498
+2025-11-01 23:09:28 - luong load :12098
+2025-11-01 23:11:19 - xu load :1416498
+2025-11-01 23:11:19 - luong load :12098
+2025-11-01 23:12:40 - xu load :1416498
+2025-11-01 23:12:40 - luong load :12098
+2025-11-01 23:17:13 - xu load :1000000000
+2025-11-01 23:17:13 - luong load :1000000000
+2025-11-01 23:21:53 - luong : 999999995
+2025-11-02 09:38:38 - xu load :1000000000
+2025-11-02 09:38:38 - luong load :999999995
+2025-11-02 09:39:56 - xu load :1000000000
+2025-11-02 09:39:56 - luong load :999999995
+2025-11-02 10:54:15 - xu load :1000000000
+2025-11-02 10:54:15 - luong load :999999995
+2025-11-02 11:13:30 - xu load :983000000
+2025-11-02 11:13:30 - luong load :999999995
+2025-11-02 11:13:48 - xu load :983000000
+2025-11-02 11:13:48 - luong load :999999995
+2025-11-02 11:14:07 - xu load :983000000
+2025-11-02 11:14:07 - luong load :999999995
+2025-11-02 11:15:56 - xu load :983000000
+2025-11-02 11:15:56 - luong load :999999995
+2025-11-02 11:18:39 - xu load :983000000
+2025-11-02 11:18:39 - luong load :999999995
+2025-11-02 11:20:25 - xu load :983000000
+2025-11-02 11:20:25 - luong load :999999995
+2025-11-02 11:20:48 - xu load :983000000
+2025-11-02 11:20:48 - luong load :999999995
+2025-11-02 11:22:54 - xu load :983000000
+2025-11-02 11:22:54 - luong load :999999995
+2025-11-02 11:23:19 - xu load :983000000
+2025-11-02 11:23:19 - luong load :999999995
+2025-11-02 11:26:35 - luong : 999999990
+2025-11-02 11:26:56 - luong : 999999985
+2025-11-02 11:27:09 - luong : 999999980
+2025-11-02 11:27:26 - luong : 999999975
+2025-11-02 11:27:40 - luong : 999999970
+2025-11-02 11:27:57 - luong : 999999965
+2025-11-02 11:29:20 - luong : 999999960
+2025-11-02 11:35:17 - luong : 999999955
+2025-11-02 11:35:32 - luong : 999999950
+2025-11-02 11:36:05 - luong : 999999945
+2025-11-02 11:36:18 - luong : 999999940
+2025-11-02 11:36:40 - luong : 999999935
+2025-11-02 11:36:57 - luong : 999999930
+2025-11-02 11:37:24 - luong : 999999925
+2025-11-02 11:37:47 - luong : 999999920
+2025-11-02 11:38:02 - luong : 999999915
+2025-11-02 11:38:18 - luong : 999999910
+2025-11-02 11:38:35 - luong : 999999905
+2025-11-02 11:39:11 - luong : 999999900
+2025-11-02 11:41:05 - luong : 999999851
+2025-11-02 11:42:08 - luong : 999999832
+2025-11-02 11:42:36 - luong : 999999800
+2025-11-02 11:42:36 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999800
+2025-11-02 11:42:38 - luong : 999999768
+2025-11-02 11:42:38 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999768
+2025-11-02 11:42:43 - luong : 999999736
+2025-11-02 11:42:43 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999736
+2025-11-02 11:42:44 - luong : 999999704
+2025-11-02 11:42:44 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999704
+2025-11-02 11:42:45 - luong : 999999672
+2025-11-02 11:42:45 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999672
+2025-11-02 11:42:45 - luong : 999999640
+2025-11-02 11:42:45 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999640
+2025-11-02 11:42:46 - luong : 999999608
+2025-11-02 11:42:46 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999608
+2025-11-02 11:42:47 - luong : 999999576
+2025-11-02 11:42:47 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999576
+2025-11-02 11:42:47 - luong : 999999544
+2025-11-02 11:42:47 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999544
+2025-11-02 11:42:48 - luong : 999999512
+2025-11-02 11:42:48 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999512
+2025-11-02 11:42:48 - luong : 999999480
+2025-11-02 11:42:48 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999480
+2025-11-02 11:42:49 - luong : 999999448
+2025-11-02 11:42:49 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999448
+2025-11-02 11:42:49 - luong : 999999416
+2025-11-02 11:42:49 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999416
+2025-11-02 11:42:50 - luong : 999999384
+2025-11-02 11:42:50 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999384
+2025-11-02 11:42:51 - luong : 999999352
+2025-11-02 11:42:51 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999352
+2025-11-02 11:42:51 - luong : 999999320
+2025-11-02 11:42:51 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999320
+2025-11-02 11:42:52 - luong : 999999288
+2025-11-02 11:42:52 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999288
+2025-11-02 11:42:52 - luong : 999999256
+2025-11-02 11:42:52 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999256
+2025-11-02 11:42:53 - luong : 999999224
+2025-11-02 11:42:53 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999224
+2025-11-02 11:42:53 - luong : 999999192
+2025-11-02 11:42:53 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999192
+2025-11-02 11:42:54 - luong : 999999160
+2025-11-02 11:42:54 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999160
+2025-11-02 11:42:54 - luong : 999999128
+2025-11-02 11:42:54 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999128
+2025-11-02 11:42:55 - luong : 999999096
+2025-11-02 11:42:55 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999096
+2025-11-02 11:42:56 - luong : 999999064
+2025-11-02 11:42:56 - Luong N�ng C?p Item Thi�n th?n tuy?t 999999064
+2025-11-02 11:43:38 - luong : 999999008
+2025-11-02 11:43:38 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999999008
+2025-11-02 11:43:39 - luong : 999998952
+2025-11-02 11:43:39 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998952
+2025-11-02 11:43:39 - luong : 999998896
+2025-11-02 11:43:39 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998896
+2025-11-02 11:43:40 - luong : 999998840
+2025-11-02 11:43:40 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998840
+2025-11-02 11:43:40 - luong : 999998784
+2025-11-02 11:43:40 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998784
+2025-11-02 11:43:41 - luong : 999998728
+2025-11-02 11:43:41 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998728
+2025-11-02 11:43:41 - luong : 999998672
+2025-11-02 11:43:41 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998672
+2025-11-02 11:43:42 - luong : 999998616
+2025-11-02 11:43:42 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998616
+2025-11-02 11:43:43 - luong : 999998560
+2025-11-02 11:43:43 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998560
+2025-11-02 11:43:44 - luong : 999998504
+2025-11-02 11:43:44 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998504
+2025-11-02 11:43:44 - luong : 999998448
+2025-11-02 11:43:44 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998448
+2025-11-02 11:43:45 - luong : 999998392
+2025-11-02 11:43:45 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998392
+2025-11-02 11:43:45 - luong : 999998336
+2025-11-02 11:43:45 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998336
+2025-11-02 11:43:46 - luong : 999998280
+2025-11-02 11:43:46 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998280
+2025-11-02 11:43:46 - luong : 999998224
+2025-11-02 11:43:46 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998224
+2025-11-02 11:43:47 - luong : 999998168
+2025-11-02 11:43:47 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998168
+2025-11-02 11:43:48 - luong : 999998112
+2025-11-02 11:43:48 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998112
+2025-11-02 11:43:48 - luong : 999998056
+2025-11-02 11:43:48 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998056
+2025-11-02 11:43:49 - luong : 999998000
+2025-11-02 11:43:49 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999998000
+2025-11-02 11:43:49 - luong : 999997944
+2025-11-02 11:43:49 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997944
+2025-11-02 11:43:50 - luong : 999997888
+2025-11-02 11:43:50 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997888
+2025-11-02 11:43:50 - luong : 999997832
+2025-11-02 11:43:50 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997832
+2025-11-02 11:43:51 - luong : 999997776
+2025-11-02 11:43:51 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997776
+2025-11-02 11:43:51 - luong : 999997720
+2025-11-02 11:43:51 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997720
+2025-11-02 11:43:52 - luong : 999997664
+2025-11-02 11:43:52 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997664
+2025-11-02 11:43:52 - luong : 999997608
+2025-11-02 11:43:52 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997608
+2025-11-02 11:43:53 - luong : 999997552
+2025-11-02 11:43:53 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997552
+2025-11-02 11:43:53 - luong : 999997496
+2025-11-02 11:43:53 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997496
+2025-11-02 11:43:54 - luong : 999997440
+2025-11-02 11:43:54 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997440
+2025-11-02 11:43:55 - luong : 999997384
+2025-11-02 11:43:55 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997384
+2025-11-02 11:43:55 - luong : 999997328
+2025-11-02 11:43:55 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997328
+2025-11-02 11:43:56 - luong : 999997272
+2025-11-02 11:43:56 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997272
+2025-11-02 11:43:56 - luong : 999997216
+2025-11-02 11:43:56 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997216
+2025-11-02 11:43:57 - luong : 999997160
+2025-11-02 11:43:57 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997160
+2025-11-02 11:43:57 - luong : 999997104
+2025-11-02 11:43:57 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997104
+2025-11-02 11:43:58 - luong : 999997048
+2025-11-02 11:43:58 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999997048
+2025-11-02 11:43:59 - luong : 999996992
+2025-11-02 11:43:59 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996992
+2025-11-02 11:43:59 - luong : 999996936
+2025-11-02 11:43:59 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996936
+2025-11-02 11:44:00 - luong : 999996880
+2025-11-02 11:44:00 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996880
+2025-11-02 11:44:01 - luong : 999996824
+2025-11-02 11:44:01 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996824
+2025-11-02 11:44:01 - luong : 999996768
+2025-11-02 11:44:01 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996768
+2025-11-02 11:44:02 - luong : 999996712
+2025-11-02 11:44:02 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996712
+2025-11-02 11:44:02 - luong : 999996656
+2025-11-02 11:44:02 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996656
+2025-11-02 11:44:03 - luong : 999996600
+2025-11-02 11:44:03 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996600
+2025-11-02 11:44:03 - luong : 999996544
+2025-11-02 11:44:03 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996544
+2025-11-02 11:44:04 - luong : 999996488
+2025-11-02 11:44:04 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996488
+2025-11-02 11:44:04 - luong : 999996432
+2025-11-02 11:44:04 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996432
+2025-11-02 11:44:05 - luong : 999996376
+2025-11-02 11:44:05 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996376
+2025-11-02 11:44:05 - luong : 999996320
+2025-11-02 11:44:05 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996320
+2025-11-02 11:44:06 - luong : 999996264
+2025-11-02 11:44:06 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996264
+2025-11-02 11:44:06 - luong : 999996208
+2025-11-02 11:44:06 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996208
+2025-11-02 11:44:07 - luong : 999996152
+2025-11-02 11:44:07 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996152
+2025-11-02 11:44:08 - luong : 999996096
+2025-11-02 11:44:08 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996096
+2025-11-02 11:44:08 - luong : 999996040
+2025-11-02 11:44:08 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999996040
+2025-11-02 11:44:09 - luong : 999995984
+2025-11-02 11:44:09 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995984
+2025-11-02 11:44:09 - luong : 999995928
+2025-11-02 11:44:09 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995928
+2025-11-02 11:44:10 - luong : 999995872
+2025-11-02 11:44:10 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995872
+2025-11-02 11:44:10 - luong : 999995816
+2025-11-02 11:44:10 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995816
+2025-11-02 11:44:11 - luong : 999995760
+2025-11-02 11:44:11 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995760
+2025-11-02 11:44:11 - luong : 999995704
+2025-11-02 11:44:11 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995704
+2025-11-02 11:44:12 - luong : 999995648
+2025-11-02 11:44:12 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995648
+2025-11-02 11:44:13 - luong : 999995592
+2025-11-02 11:44:13 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995592
+2025-11-02 11:44:13 - luong : 999995536
+2025-11-02 11:44:13 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995536
+2025-11-02 11:44:14 - luong : 999995480
+2025-11-02 11:44:14 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995480
+2025-11-02 11:44:14 - luong : 999995424
+2025-11-02 11:44:14 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995424
+2025-11-02 11:44:15 - luong : 999995368
+2025-11-02 11:44:15 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995368
+2025-11-02 11:44:16 - luong : 999995312
+2025-11-02 11:44:16 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995312
+2025-11-02 11:44:16 - luong : 999995256
+2025-11-02 11:44:16 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995256
+2025-11-02 11:44:17 - luong : 999995200
+2025-11-02 11:44:17 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995200
+2025-11-02 11:44:17 - luong : 999995144
+2025-11-02 11:44:17 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995144
+2025-11-02 11:44:18 - luong : 999995088
+2025-11-02 11:44:18 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995088
+2025-11-02 11:44:19 - luong : 999995032
+2025-11-02 11:44:19 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999995032
+2025-11-02 11:44:19 - luong : 999994976
+2025-11-02 11:44:19 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994976
+2025-11-02 11:44:20 - luong : 999994920
+2025-11-02 11:44:20 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994920
+2025-11-02 11:44:20 - luong : 999994864
+2025-11-02 11:44:20 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994864
+2025-11-02 11:44:22 - luong : 999994808
+2025-11-02 11:44:22 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994808
+2025-11-02 11:44:23 - luong : 999994752
+2025-11-02 11:44:23 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994752
+2025-11-02 11:44:23 - luong : 999994696
+2025-11-02 11:44:23 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994696
+2025-11-02 11:44:24 - luong : 999994640
+2025-11-02 11:44:24 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994640
+2025-11-02 11:44:24 - luong : 999994584
+2025-11-02 11:44:24 - Luong N�ng C?p Item Thi�n th?n tinh kh�i 999994584
+2025-11-02 11:46:07 - luong : 999994506
+2025-11-02 11:46:07 - Luong N�ng C?p Item Thi�n th?n h? m?nh to�n n�ng 999994506
+2025-11-02 11:46:08 - luong : 999994428
+2025-11-02 11:46:08 - Luong N�ng C?p Item Thi�n th?n h? m?nh to�n n�ng 999994428
+2025-11-02 11:46:08 - luong : 999994350
+2025-11-02 11:46:08 - Luong N�ng C?p Item Thi�n th?n h? m?nh to�n n�ng 999994350
+2025-11-02 11:46:56 - luong : 999994345
+2025-11-02 11:47:15 - luong : 999994340
+2025-11-02 11:47:32 - luong : 999994335
+2025-11-02 11:47:47 - luong : 999994330
+2025-11-02 11:48:03 - luong : 999994325
+2025-11-02 11:48:20 - luong : 999994320
+2025-11-02 11:48:35 - luong : 999994315
+2025-11-02 11:48:56 - luong : 999994310
+2025-11-02 11:49:15 - luong : 999994305
+2025-11-02 11:49:29 - luong : 999994300
+2025-11-02 11:49:46 - luong : 999994295
+2025-11-02 11:50:04 - luong : 999994290
+2025-11-02 11:50:20 - luong : 999994285
+2025-11-02 11:50:34 - luong : 999994280
+2025-11-02 11:50:48 - luong : 999994275
+2025-11-02 11:51:04 - luong : 999994270
+2025-11-02 11:51:22 - luong : 999994265
+2025-11-02 11:51:43 - luong : 999994260
+2025-11-02 11:51:58 - luong : 999994255
+2025-11-02 11:52:21 - luong : 999994250
+2025-11-02 11:52:38 - luong : 999994245
+2025-11-02 11:52:53 - luong : 999994240
+2025-11-02 11:53:10 - luong : 999994235
+2025-11-02 11:53:25 - luong : 999994230
+2025-11-02 11:53:56 - luong : 999994225
+2025-11-02 11:54:11 - luong : 999994220
+2025-11-02 11:54:25 - luong : 999994215
+2025-11-02 11:54:40 - luong : 999994210
+2025-11-02 11:54:55 - luong : 999994205
+2025-11-02 11:55:29 - luong : 999994200
+2025-11-02 11:55:43 - luong : 999994195
+2025-11-02 11:56:01 - luong : 999994190
+2025-11-02 11:56:18 - luong : 999994185
+2025-11-02 11:56:32 - luong : 999994180
+2025-11-02 11:56:48 - luong : 999994175
+2025-11-02 11:57:02 - luong : 999994170
+2025-11-02 11:57:17 - luong : 999994165
+2025-11-02 11:57:30 - luong : 999994160
+2025-11-02 11:57:43 - luong : 999994155
+2025-11-02 11:58:04 - luong : 999994150
+2025-11-02 11:59:04 - luong : 999994145
+2025-11-02 11:59:52 - luong : 999994140
+2025-11-02 12:01:00 - luong : 999994135
+2025-11-02 12:01:16 - luong : 999994130
+2025-11-02 12:01:30 - luong : 999994125
+2025-11-02 12:01:45 - luong : 999994120
+2025-11-02 12:18:00 - xu load :975144360
+2025-11-02 12:18:00 - luong load :999994120
+2025-11-02 12:24:37 - xu load :975144360
+2025-11-02 12:24:37 - luong load :999994120
+2025-11-02 12:24:37 - addItemToChests error 2500000 Item Sen ng? s?c
+2025-11-02 12:24:53 - FindItemInChests bug 2500000 Item Sen ng? s?c
+2025-11-02 12:24:53 - FindItemInChests bug 2500000 Item Sen ng? s?c
+2025-11-02 12:24:53 - removeItem error 2500000 Item Sen ng? s?c
+2025-11-02 12:25:23 - FindItemInChests bug 2499500 Item Sen ng? s?c
+2025-11-02 12:26:04 - FindItemInChests bug 2499500 Item Sen ng? s?c
+2025-11-02 12:26:04 - FindItemInChests bug 2499500 Item Sen ng? s?c
+2025-11-02 12:26:04 - removeItem error 2499500 Item Sen ng? s?c
+2025-11-02 12:29:19 - FindItemInChests bug 2499250 Item Sen ng? s?c
+2025-11-02 12:29:19 - FindItemInChests bug 2499250 Item Sen ng? s?c
+2025-11-02 12:29:19 - removeItem error 2499250 Item Sen ng? s?c
+2025-11-02 12:29:19 - luong : 999994090
+2025-11-02 12:29:19 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u954144360 luong 999994090
+2025-11-02 12:29:20 - FindItemInChests bug 2499230 Item Sen ng? s?c
+2025-11-02 12:29:20 - FindItemInChests bug 2499230 Item Sen ng? s?c
+2025-11-02 12:29:20 - removeItem error 2499230 Item Sen ng? s?c
+2025-11-02 12:29:20 - luong : 999994060
+2025-11-02 12:29:20 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u953144360 luong 999994060
+2025-11-02 12:29:22 - FindItemInChests bug 2499210 Item Sen ng? s?c
+2025-11-02 12:29:22 - FindItemInChests bug 2499210 Item Sen ng? s?c
+2025-11-02 12:29:22 - removeItem error 2499210 Item Sen ng? s?c
+2025-11-02 12:29:22 - luong : 999994030
+2025-11-02 12:29:22 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u952144360 luong 999994030
+2025-11-02 12:29:27 - FindItemInChests bug 2499190 Item Sen ng? s?c
+2025-11-02 12:29:27 - FindItemInChests bug 2499190 Item Sen ng? s?c
+2025-11-02 12:29:27 - removeItem error 2499190 Item Sen ng? s?c
+2025-11-02 12:29:27 - luong : 999994000
+2025-11-02 12:29:27 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u951144360 luong 999994000
+2025-11-02 12:29:28 - FindItemInChests bug 2499170 Item Sen ng? s?c
+2025-11-02 12:29:28 - FindItemInChests bug 2499170 Item Sen ng? s?c
+2025-11-02 12:29:28 - removeItem error 2499170 Item Sen ng? s?c
+2025-11-02 12:29:28 - luong : 999993970
+2025-11-02 12:29:28 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u950144360 luong 999993970
+2025-11-02 12:29:30 - FindItemInChests bug 2499150 Item Sen ng? s?c
+2025-11-02 12:29:30 - FindItemInChests bug 2499150 Item Sen ng? s?c
+2025-11-02 12:29:30 - removeItem error 2499150 Item Sen ng? s?c
+2025-11-02 12:29:30 - luong : 999993940
+2025-11-02 12:29:30 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u949144360 luong 999993940
+2025-11-02 12:29:31 - FindItemInChests bug 2499130 Item Sen ng? s?c
+2025-11-02 12:29:31 - FindItemInChests bug 2499130 Item Sen ng? s?c
+2025-11-02 12:29:31 - removeItem error 2499130 Item Sen ng? s?c
+2025-11-02 12:29:31 - luong : 999993910
+2025-11-02 12:29:31 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u948144360 luong 999993910
+2025-11-02 12:29:33 - FindItemInChests bug 2499110 Item Sen ng? s?c
+2025-11-02 12:29:33 - FindItemInChests bug 2499110 Item Sen ng? s?c
+2025-11-02 12:29:33 - removeItem error 2499110 Item Sen ng? s?c
+2025-11-02 12:29:33 - luong : 999993880
+2025-11-02 12:29:33 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u947144360 luong 999993880
+2025-11-02 12:29:34 - FindItemInChests bug 2499090 Item Sen ng? s?c
+2025-11-02 12:29:34 - FindItemInChests bug 2499090 Item Sen ng? s?c
+2025-11-02 12:29:34 - removeItem error 2499090 Item Sen ng? s?c
+2025-11-02 12:29:34 - luong : 999993850
+2025-11-02 12:29:34 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u946144360 luong 999993850
+2025-11-02 12:29:35 - FindItemInChests bug 2499070 Item Sen ng? s?c
+2025-11-02 12:29:35 - FindItemInChests bug 2499070 Item Sen ng? s?c
+2025-11-02 12:29:35 - removeItem error 2499070 Item Sen ng? s?c
+2025-11-02 12:29:35 - luong : 999993820
+2025-11-02 12:29:35 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u945144360 luong 999993820
+2025-11-02 12:29:37 - FindItemInChests bug 2499050 Item Sen ng? s?c
+2025-11-02 12:29:37 - FindItemInChests bug 2499050 Item Sen ng? s?c
+2025-11-02 12:29:37 - removeItem error 2499050 Item Sen ng? s?c
+2025-11-02 12:29:37 - luong : 999993790
+2025-11-02 12:29:37 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u944144360 luong 999993790
+2025-11-02 12:29:38 - FindItemInChests bug 2499030 Item Sen ng? s?c
+2025-11-02 12:29:38 - FindItemInChests bug 2499030 Item Sen ng? s?c
+2025-11-02 12:29:38 - removeItem error 2499030 Item Sen ng? s?c
+2025-11-02 12:29:38 - luong : 999993760
+2025-11-02 12:29:38 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u943144360 luong 999993760
+2025-11-02 12:29:40 - FindItemInChests bug 2499010 Item Sen ng? s?c
+2025-11-02 12:29:40 - FindItemInChests bug 2499010 Item Sen ng? s?c
+2025-11-02 12:29:40 - removeItem error 2499010 Item Sen ng? s?c
+2025-11-02 12:29:40 - luong : 999993730
+2025-11-02 12:29:40 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u942144360 luong 999993730
+2025-11-02 12:29:41 - FindItemInChests bug 2498990 Item Sen ng? s?c
+2025-11-02 12:29:41 - FindItemInChests bug 2498990 Item Sen ng? s?c
+2025-11-02 12:29:41 - removeItem error 2498990 Item Sen ng? s?c
+2025-11-02 12:29:41 - luong : 999993700
+2025-11-02 12:29:41 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u941144360 luong 999993700
+2025-11-02 12:29:43 - FindItemInChests bug 2498970 Item Sen ng? s?c
+2025-11-02 12:29:43 - FindItemInChests bug 2498970 Item Sen ng? s?c
+2025-11-02 12:29:43 - removeItem error 2498970 Item Sen ng? s?c
+2025-11-02 12:29:43 - luong : 999993670
+2025-11-02 12:29:43 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u940144360 luong 999993670
+2025-11-02 12:29:44 - FindItemInChests bug 2498950 Item Sen ng? s?c
+2025-11-02 12:29:44 - FindItemInChests bug 2498950 Item Sen ng? s?c
+2025-11-02 12:29:44 - removeItem error 2498950 Item Sen ng? s?c
+2025-11-02 12:29:44 - luong : 999993640
+2025-11-02 12:29:44 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u939144360 luong 999993640
+2025-11-02 12:29:46 - FindItemInChests bug 2498930 Item Sen ng? s?c
+2025-11-02 12:29:46 - FindItemInChests bug 2498930 Item Sen ng? s?c
+2025-11-02 12:29:46 - removeItem error 2498930 Item Sen ng? s?c
+2025-11-02 12:29:46 - luong : 999993610
+2025-11-02 12:29:46 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u938144360 luong 999993610
+2025-11-02 12:29:48 - FindItemInChests bug 2498910 Item Sen ng? s?c
+2025-11-02 12:29:48 - FindItemInChests bug 2498910 Item Sen ng? s?c
+2025-11-02 12:29:48 - removeItem error 2498910 Item Sen ng? s?c
+2025-11-02 12:29:48 - luong : 999993580
+2025-11-02 12:29:48 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u937144360 luong 999993580
+2025-11-02 12:29:49 - FindItemInChests bug 2498890 Item Sen ng? s?c
+2025-11-02 12:29:49 - FindItemInChests bug 2498890 Item Sen ng? s?c
+2025-11-02 12:29:49 - removeItem error 2498890 Item Sen ng? s?c
+2025-11-02 12:29:49 - luong : 999993550
+2025-11-02 12:29:49 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u936144360 luong 999993550
+2025-11-02 12:29:51 - FindItemInChests bug 2498870 Item Sen ng? s?c
+2025-11-02 12:29:51 - FindItemInChests bug 2498870 Item Sen ng? s?c
+2025-11-02 12:29:51 - removeItem error 2498870 Item Sen ng? s?c
+2025-11-02 12:29:51 - luong : 999993520
+2025-11-02 12:29:51 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u935144360 luong 999993520
+2025-11-02 12:29:52 - FindItemInChests bug 2498850 Item Sen ng? s?c
+2025-11-02 12:29:52 - FindItemInChests bug 2498850 Item Sen ng? s?c
+2025-11-02 12:29:52 - removeItem error 2498850 Item Sen ng? s?c
+2025-11-02 12:29:52 - luong : 999993490
+2025-11-02 12:29:52 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u934144360 luong 999993490
+2025-11-02 12:29:54 - FindItemInChests bug 2498830 Item Sen ng? s?c
+2025-11-02 12:29:54 - FindItemInChests bug 2498830 Item Sen ng? s?c
+2025-11-02 12:29:54 - removeItem error 2498830 Item Sen ng? s?c
+2025-11-02 12:29:54 - luong : 999993460
+2025-11-02 12:29:54 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u933144360 luong 999993460
+2025-11-02 12:29:55 - FindItemInChests bug 2498810 Item Sen ng? s?c
+2025-11-02 12:29:55 - FindItemInChests bug 2498810 Item Sen ng? s?c
+2025-11-02 12:29:55 - removeItem error 2498810 Item Sen ng? s?c
+2025-11-02 12:29:55 - luong : 999993430
+2025-11-02 12:29:55 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u932144360 luong 999993430
+2025-11-02 12:29:56 - FindItemInChests bug 2498790 Item Sen ng? s?c
+2025-11-02 12:29:56 - FindItemInChests bug 2498790 Item Sen ng? s?c
+2025-11-02 12:29:56 - removeItem error 2498790 Item Sen ng? s?c
+2025-11-02 12:29:56 - luong : 999993400
+2025-11-02 12:29:56 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u931144360 luong 999993400
+2025-11-02 12:30:18 - FindItemInChests bug 2498770 Item Sen ng? s?c
+2025-11-02 12:30:18 - FindItemInChests bug 2498770 Item Sen ng? s?c
+2025-11-02 12:30:18 - removeItem error 2498770 Item Sen ng? s?c
+2025-11-02 12:30:18 - luong : 999993370
+2025-11-02 12:30:18 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u930144360 luong 999993370
+2025-11-02 12:30:20 - FindItemInChests bug 2498750 Item Sen ng? s?c
+2025-11-02 12:30:20 - FindItemInChests bug 2498750 Item Sen ng? s?c
+2025-11-02 12:30:20 - removeItem error 2498750 Item Sen ng? s?c
+2025-11-02 12:30:20 - luong : 999993340
+2025-11-02 12:30:20 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u929144360 luong 999993340
+2025-11-02 12:30:21 - FindItemInChests bug 2498730 Item Sen ng? s?c
+2025-11-02 12:30:21 - FindItemInChests bug 2498730 Item Sen ng? s?c
+2025-11-02 12:30:21 - removeItem error 2498730 Item Sen ng? s?c
+2025-11-02 12:30:21 - luong : 999993310
+2025-11-02 12:30:21 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u928144360 luong 999993310
+2025-11-02 12:30:23 - FindItemInChests bug 2498710 Item Sen ng? s?c
+2025-11-02 12:30:23 - FindItemInChests bug 2498710 Item Sen ng? s?c
+2025-11-02 12:30:23 - removeItem error 2498710 Item Sen ng? s?c
+2025-11-02 12:30:23 - luong : 999993280
+2025-11-02 12:30:23 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u927144360 luong 999993280
+2025-11-02 12:30:23 - FindItemInChests bug 2498690 Item Sen ng? s?c
+2025-11-02 12:30:23 - FindItemInChests bug 2498690 Item Sen ng? s?c
+2025-11-02 12:30:23 - removeItem error 2498690 Item Sen ng? s?c
+2025-11-02 12:30:23 - luong : 999993250
+2025-11-02 12:30:23 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u926144360 luong 999993250
+2025-11-02 12:30:24 - FindItemInChests bug 2498670 Item Sen ng? s?c
+2025-11-02 12:30:24 - FindItemInChests bug 2498670 Item Sen ng? s?c
+2025-11-02 12:30:24 - removeItem error 2498670 Item Sen ng? s?c
+2025-11-02 12:30:24 - luong : 999993220
+2025-11-02 12:30:24 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u925144360 luong 999993220
+2025-11-02 12:30:25 - FindItemInChests bug 2498650 Item Sen ng? s?c
+2025-11-02 12:30:25 - FindItemInChests bug 2498650 Item Sen ng? s?c
+2025-11-02 12:30:25 - removeItem error 2498650 Item Sen ng? s?c
+2025-11-02 12:30:25 - luong : 999993190
+2025-11-02 12:30:25 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u924144360 luong 999993190
+2025-11-02 12:30:27 - FindItemInChests bug 2498630 Item Sen ng? s?c
+2025-11-02 12:30:27 - FindItemInChests bug 2498630 Item Sen ng? s?c
+2025-11-02 12:30:27 - removeItem error 2498630 Item Sen ng? s?c
+2025-11-02 12:30:27 - luong : 999993160
+2025-11-02 12:30:27 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u923144360 luong 999993160
+2025-11-02 12:30:28 - FindItemInChests bug 2498610 Item Sen ng? s?c
+2025-11-02 12:30:28 - FindItemInChests bug 2498610 Item Sen ng? s?c
+2025-11-02 12:30:28 - removeItem error 2498610 Item Sen ng? s?c
+2025-11-02 12:30:28 - luong : 999993130
+2025-11-02 12:30:28 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u922144360 luong 999993130
+2025-11-02 12:30:30 - FindItemInChests bug 2498590 Item Sen ng? s?c
+2025-11-02 12:30:30 - FindItemInChests bug 2498590 Item Sen ng? s?c
+2025-11-02 12:30:30 - removeItem error 2498590 Item Sen ng? s?c
+2025-11-02 12:30:30 - luong : 999993100
+2025-11-02 12:30:30 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u921144360 luong 999993100
+2025-11-02 12:30:33 - FindItemInChests bug 2498570 Item Sen ng? s?c
+2025-11-02 12:30:33 - FindItemInChests bug 2498570 Item Sen ng? s?c
+2025-11-02 12:30:33 - removeItem error 2498570 Item Sen ng? s?c
+2025-11-02 12:30:33 - luong : 999993070
+2025-11-02 12:30:33 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u920144360 luong 999993070
+2025-11-02 12:30:35 - FindItemInChests bug 2498550 Item Sen ng? s?c
+2025-11-02 12:30:35 - FindItemInChests bug 2498550 Item Sen ng? s?c
+2025-11-02 12:30:35 - removeItem error 2498550 Item Sen ng? s?c
+2025-11-02 12:30:35 - luong : 999993040
+2025-11-02 12:30:35 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u919144360 luong 999993040
+2025-11-02 12:30:37 - FindItemInChests bug 2498530 Item Sen ng? s?c
+2025-11-02 12:30:37 - FindItemInChests bug 2498530 Item Sen ng? s?c
+2025-11-02 12:30:37 - removeItem error 2498530 Item Sen ng? s?c
+2025-11-02 12:30:37 - luong : 999993010
+2025-11-02 12:30:37 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u918144360 luong 999993010
+2025-11-02 12:30:38 - FindItemInChests bug 2498510 Item Sen ng? s?c
+2025-11-02 12:30:38 - FindItemInChests bug 2498510 Item Sen ng? s?c
+2025-11-02 12:30:38 - removeItem error 2498510 Item Sen ng? s?c
+2025-11-02 12:30:38 - luong : 999992980
+2025-11-02 12:30:38 - Xu Luong N�ng C?p Item C�nh L�i Quang Vinh Di?u917144360 luong 999992980
+2025-11-02 12:41:58 - xu load :975144360
+2025-11-02 12:41:58 - luong load :999994120
+2025-11-02 12:52:57 - xu Nâng Cấp Item Cung xanh thần bí 975132360
+2025-11-02 12:53:01 - xu Nâng Cấp Item Cung xanh thần bí 975120360
+2025-11-02 12:53:02 - xu Nâng Cấp Item Cung xanh thần bí 975108360
+2025-11-02 12:53:03 - xu Nâng Cấp Item Cung xanh thần bí 975096360
+2025-11-02 12:53:03 - xu Nâng Cấp Item Cung xanh thần bí 975084360
+2025-11-02 12:53:04 - xu Nâng Cấp Item Cung xanh thần bí 975072360
+2025-11-02 12:53:04 - xu Nâng Cấp Item Cung xanh thần bí 975060360
+2025-11-02 12:53:05 - xu Nâng Cấp Item Cung xanh thần bí 975048360
+2025-11-02 12:53:06 - xu Nâng Cấp Item Cung xanh thần bí 975036360
+2025-11-02 12:53:07 - xu Nâng Cấp Item Cung xanh thần bí 975024360
+2025-11-02 12:53:09 - xu Nâng Cấp Item Cung xanh thần bí 975012360
+2025-11-02 12:53:10 - xu Nâng Cấp Item Cung xanh thần bí 975000360
+2025-11-02 12:53:10 - xu Nâng Cấp Item Cung xanh thần bí 974988360
+2025-11-02 12:53:11 - xu Nâng Cấp Item Cung xanh thần bí 974976360
+2025-11-02 12:53:11 - xu Nâng Cấp Item Cung xanh thần bí 974964360
+2025-11-02 12:53:12 - xu Nâng Cấp Item Cung xanh thần bí 974952360
+2025-11-02 12:53:12 - xu Nâng Cấp Item Cung xanh thần bí 974940360
+2025-11-02 12:53:13 - xu Nâng Cấp Item Cung xanh thần bí 974928360
+2025-11-02 12:53:13 - xu Nâng Cấp Item Cung xanh thần bí 974916360
+2025-11-02 12:53:14 - xu Nâng Cấp Item Cung xanh thần bí 974904360
+2025-11-02 12:53:14 - xu Nâng Cấp Item Cung xanh thần bí 974892360
+2025-11-02 12:53:15 - xu Nâng Cấp Item Cung xanh thần bí 974880360
+2025-11-02 12:53:15 - xu Nâng Cấp Item Cung xanh thần bí 974868360
+2025-11-02 12:53:16 - xu Nâng Cấp Item Cung xanh thần bí 974856360
+2025-11-02 12:53:16 - xu Nâng Cấp Item Cung xanh thần bí 974844360
+2025-11-02 12:53:17 - xu Nâng Cấp Item Cung xanh thần bí 974832360
+2025-11-02 12:53:18 - xu Nâng Cấp Item Cung xanh thần bí 974820360
+2025-11-02 12:53:18 - xu Nâng Cấp Item Cung xanh thần bí 974808360
+2025-11-02 12:53:19 - xu Nâng Cấp Item Cung xanh thần bí 974796360
+2025-11-02 12:53:23 - xu Nâng Cấp Item Cung xanh thần bí 974784360
+2025-11-02 12:54:01 - luong : 999994108
+2025-11-02 12:54:01 - Luong Nâng Cấp Item Cung xanh thần bí 999994108
+2025-11-02 12:54:01 - luong : 999994096
+2025-11-02 12:54:01 - Luong Nâng Cấp Item Cung xanh thần bí 999994096
+2025-11-02 12:54:02 - luong : 999994084
+2025-11-02 12:54:02 - Luong Nâng Cấp Item Cung xanh thần bí 999994084
+2025-11-02 12:54:02 - luong : 999994072
+2025-11-02 12:54:02 - Luong Nâng Cấp Item Cung xanh thần bí 999994072
+2025-11-02 12:54:03 - luong : 999994060
+2025-11-02 12:54:03 - Luong Nâng Cấp Item Cung xanh thần bí 999994060
+2025-11-02 12:54:03 - luong : 999994048
+2025-11-02 12:54:03 - Luong Nâng Cấp Item Cung xanh thần bí 999994048
+2025-11-02 12:54:04 - luong : 999994036
+2025-11-02 12:54:04 - Luong Nâng Cấp Item Cung xanh thần bí 999994036
+2025-11-02 12:54:04 - luong : 999994024
+2025-11-02 12:54:04 - Luong Nâng Cấp Item Cung xanh thần bí 999994024
+2025-11-02 12:54:05 - luong : 999994012
+2025-11-02 12:54:05 - Luong Nâng Cấp Item Cung xanh thần bí 999994012
+2025-11-02 12:54:09 - luong : 999994000
+2025-11-02 12:54:09 - Luong Nâng Cấp Item Cung xanh thần bí 999994000
+2025-11-02 12:54:09 - luong : 999993988
+2025-11-02 12:54:09 - Luong Nâng Cấp Item Cung xanh thần bí 999993988
+2025-11-02 12:54:10 - luong : 999993976
+2025-11-02 12:54:10 - Luong Nâng Cấp Item Cung xanh thần bí 999993976
+2025-11-02 12:54:10 - luong : 999993964
+2025-11-02 12:54:10 - Luong Nâng Cấp Item Cung xanh thần bí 999993964
+2025-11-02 12:54:11 - luong : 999993952
+2025-11-02 12:54:11 - Luong Nâng Cấp Item Cung xanh thần bí 999993952
+2025-11-02 12:54:11 - luong : 999993940
+2025-11-02 12:54:11 - Luong Nâng Cấp Item Cung xanh thần bí 999993940
+2025-11-02 12:54:12 - luong : 999993928
+2025-11-02 12:54:12 - Luong Nâng Cấp Item Cung xanh thần bí 999993928
+2025-11-02 12:54:12 - luong : 999993916
+2025-11-02 12:54:12 - Luong Nâng Cấp Item Cung xanh thần bí 999993916
+2025-11-02 12:54:13 - luong : 999993904
+2025-11-02 12:54:13 - Luong Nâng Cấp Item Cung xanh thần bí 999993904
+2025-11-02 12:54:13 - luong : 999993892
+2025-11-02 12:54:13 - Luong Nâng Cấp Item Cung xanh thần bí 999993892
+2025-11-02 12:54:14 - luong : 999993880
+2025-11-02 12:54:14 - Luong Nâng Cấp Item Cung xanh thần bí 999993880
+2025-11-02 12:54:15 - luong : 999993868
+2025-11-02 12:54:15 - Luong Nâng Cấp Item Cung xanh thần bí 999993868
+2025-11-02 12:54:15 - luong : 999993856
+2025-11-02 12:54:15 - Luong Nâng Cấp Item Cung xanh thần bí 999993856
+2025-11-02 12:54:16 - luong : 999993844
+2025-11-02 12:54:16 - Luong Nâng Cấp Item Cung xanh thần bí 999993844
+2025-11-02 12:54:16 - luong : 999993832
+2025-11-02 12:54:16 - Luong Nâng Cấp Item Cung xanh thần bí 999993832
+2025-11-02 12:54:17 - luong : 999993820
+2025-11-02 12:54:17 - Luong Nâng Cấp Item Cung xanh thần bí 999993820
+2025-11-02 12:54:17 - luong : 999993808
+2025-11-02 12:54:17 - Luong Nâng Cấp Item Cung xanh thần bí 999993808
+2025-11-02 12:54:18 - luong : 999993796
+2025-11-02 12:54:18 - Luong Nâng Cấp Item Cung xanh thần bí 999993796
+2025-11-02 12:54:19 - luong : 999993784
+2025-11-02 12:54:19 - Luong Nâng Cấp Item Cung xanh thần bí 999993784
+2025-11-02 12:54:19 - luong : 999993772
+2025-11-02 12:54:19 - Luong Nâng Cấp Item Cung xanh thần bí 999993772
+2025-11-02 12:54:20 - luong : 999993760
+2025-11-02 12:54:20 - Luong Nâng Cấp Item Cung xanh thần bí 999993760
+2025-11-02 12:54:20 - luong : 999993748
+2025-11-02 12:54:20 - Luong Nâng Cấp Item Cung xanh thần bí 999993748
+2025-11-02 12:54:21 - luong : 999993736
+2025-11-02 12:54:21 - Luong Nâng Cấp Item Cung xanh thần bí 999993736
+2025-11-02 12:54:21 - luong : 999993724
+2025-11-02 12:54:21 - Luong Nâng Cấp Item Cung xanh thần bí 999993724
+2025-11-02 12:54:22 - luong : 999993712
+2025-11-02 12:54:22 - Luong Nâng Cấp Item Cung xanh thần bí 999993712
+2025-11-02 12:54:23 - luong : 999993700
+2025-11-02 12:54:23 - Luong Nâng Cấp Item Cung xanh thần bí 999993700
+2025-11-02 12:54:23 - luong : 999993688
+2025-11-02 12:54:23 - Luong Nâng Cấp Item Cung xanh thần bí 999993688
+2025-11-02 12:54:24 - luong : 999993676
+2025-11-02 12:54:24 - Luong Nâng Cấp Item Cung xanh thần bí 999993676
+2025-11-02 12:54:24 - luong : 999993664
+2025-11-02 12:54:24 - Luong Nâng Cấp Item Cung xanh thần bí 999993664
+2025-11-02 12:54:25 - luong : 999993652
+2025-11-02 12:54:25 - Luong Nâng Cấp Item Cung xanh thần bí 999993652
+2025-11-02 12:54:25 - luong : 999993640
+2025-11-02 12:54:25 - Luong Nâng Cấp Item Cung xanh thần bí 999993640
+2025-11-02 12:54:26 - luong : 999993628
+2025-11-02 12:54:26 - Luong Nâng Cấp Item Cung xanh thần bí 999993628
+2025-11-02 12:54:26 - luong : 999993616
+2025-11-02 12:54:26 - Luong Nâng Cấp Item Cung xanh thần bí 999993616
+2025-11-02 12:54:27 - luong : 999993604
+2025-11-02 12:54:27 - Luong Nâng Cấp Item Cung xanh thần bí 999993604
+2025-11-02 12:54:27 - luong : 999993592
+2025-11-02 12:54:27 - Luong Nâng Cấp Item Cung xanh thần bí 999993592
+2025-11-02 12:54:28 - luong : 999993580
+2025-11-02 12:54:28 - Luong Nâng Cấp Item Cung xanh thần bí 999993580
+2025-11-02 13:08:02 - luong : 999993574
+2025-11-02 13:08:02 - Luong Nâng Cấp Item cánh tiểu thiên thần màu nhiệm 999993574
+2025-11-02 13:08:04 - luong : 999993566
+2025-11-02 13:08:04 - Luong Nâng Cấp Item cánh thiên thần 999993566
+2025-11-02 13:08:05 - luong : 999993558
+2025-11-02 13:08:05 - Luong Nâng Cấp Item cánh thiên thần 999993558
+2025-11-02 13:08:05 - luong : 999993550
+2025-11-02 13:08:05 - Luong Nâng Cấp Item cánh thiên thần 999993550
+2025-11-02 13:08:07 - luong : 999993540
+2025-11-02 13:08:07 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993540
+2025-11-02 13:08:08 - luong : 999993530
+2025-11-02 13:08:08 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993530
+2025-11-02 13:08:08 - luong : 999993520
+2025-11-02 13:08:08 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993520
+2025-11-02 13:08:09 - luong : 999993510
+2025-11-02 13:08:09 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993510
+2025-11-02 13:08:09 - luong : 999993500
+2025-11-02 13:08:09 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993500
+2025-11-02 13:08:10 - luong : 999993490
+2025-11-02 13:08:10 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993490
+2025-11-02 13:08:10 - luong : 999993480
+2025-11-02 13:08:10 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993480
+2025-11-02 13:08:11 - luong : 999993470
+2025-11-02 13:08:11 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993470
+2025-11-02 13:08:14 - luong : 999993460
+2025-11-02 13:08:14 - Luong Nâng Cấp Item cánh thiên thần màu nhiệm 999993460
+2025-11-02 13:08:16 - luong : 999993446
+2025-11-02 13:08:16 - Luong Nâng Cấp Item cánh vệ thần 999993446
+2025-11-02 13:08:17 - luong : 999993432
+2025-11-02 13:08:17 - Luong Nâng Cấp Item cánh vệ thần 999993432
+2025-11-02 13:08:18 - luong : 999993418
+2025-11-02 13:08:18 - Luong Nâng Cấp Item cánh vệ thần 999993418
+2025-11-02 13:08:18 - luong : 999993404
+2025-11-02 13:08:18 - Luong Nâng Cấp Item cánh vệ thần 999993404
+2025-11-02 13:08:19 - luong : 999993390
+2025-11-02 13:08:19 - Luong Nâng Cấp Item cánh vệ thần 999993390
+2025-11-02 13:08:19 - luong : 999993376
+2025-11-02 13:08:19 - Luong Nâng Cấp Item cánh vệ thần 999993376
+2025-11-02 13:08:20 - luong : 999993362
+2025-11-02 13:08:20 - Luong Nâng Cấp Item cánh vệ thần 999993362
+2025-11-02 13:08:21 - luong : 999993348
+2025-11-02 13:08:21 - Luong Nâng Cấp Item cánh vệ thần 999993348
+2025-11-02 13:08:23 - luong : 999993326
+2025-11-02 13:08:23 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993326
+2025-11-02 13:08:24 - luong : 999993304
+2025-11-02 13:08:24 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993304
+2025-11-02 13:08:24 - luong : 999993282
+2025-11-02 13:08:24 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993282
+2025-11-02 13:08:25 - luong : 999993260
+2025-11-02 13:08:25 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993260
+2025-11-02 13:08:25 - luong : 999993238
+2025-11-02 13:08:25 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993238
+2025-11-02 13:08:26 - luong : 999993216
+2025-11-02 13:08:26 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993216
+2025-11-02 13:08:27 - luong : 999993194
+2025-11-02 13:08:27 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993194
+2025-11-02 13:08:27 - luong : 999993172
+2025-11-02 13:08:27 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993172
+2025-11-02 13:08:28 - luong : 999993150
+2025-11-02 13:08:28 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993150
+2025-11-02 13:08:29 - luong : 999993128
+2025-11-02 13:08:29 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993128
+2025-11-02 13:08:30 - luong : 999993106
+2025-11-02 13:08:30 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993106
+2025-11-02 13:08:30 - luong : 999993084
+2025-11-02 13:08:30 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993084
+2025-11-02 13:08:31 - luong : 999993062
+2025-11-02 13:08:31 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993062
+2025-11-02 13:08:31 - luong : 999993040
+2025-11-02 13:08:31 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993040
+2025-11-02 13:08:32 - luong : 999993018
+2025-11-02 13:08:32 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999993018
+2025-11-02 13:08:33 - luong : 999992996
+2025-11-02 13:08:33 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999992996
+2025-11-02 13:08:33 - luong : 999992974
+2025-11-02 13:08:33 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999992974
+2025-11-02 13:08:34 - luong : 999992952
+2025-11-02 13:08:34 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999992952
+2025-11-02 13:08:34 - luong : 999992930
+2025-11-02 13:08:34 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999992930
+2025-11-02 13:08:35 - luong : 999992908
+2025-11-02 13:08:35 - Luong Nâng Cấp Item cánh vệ thần màu nhiệm 999992908
+2025-11-02 13:08:42 - luong : 999992869
+2025-11-02 13:08:42 - Luong Nâng Cấp Item Cánh Thiên sứ 999992869
+2025-11-02 13:08:44 - luong : 999992830
+2025-11-02 13:08:44 - Luong Nâng Cấp Item Cánh Thiên sứ 999992830
+2025-11-02 13:08:45 - luong : 999992791
+2025-11-02 13:08:45 - Luong Nâng Cấp Item Cánh Thiên sứ 999992791
+2025-11-02 13:08:47 - luong : 999992752
+2025-11-02 13:08:47 - Luong Nâng Cấp Item Cánh Thiên sứ 999992752
+2025-11-02 13:08:48 - luong : 999992713
+2025-11-02 13:08:48 - Luong Nâng Cấp Item Cánh Thiên sứ 999992713
+2025-11-02 13:08:48 - luong : 999992674
+2025-11-02 13:08:48 - Luong Nâng Cấp Item Cánh Thiên sứ 999992674
+2025-11-02 13:08:49 - luong : 999992635
+2025-11-02 13:08:49 - Luong Nâng Cấp Item Cánh Thiên sứ 999992635
+2025-11-02 13:08:49 - luong : 999992596
+2025-11-02 13:08:49 - Luong Nâng Cấp Item Cánh Thiên sứ 999992596
+2025-11-02 13:08:50 - luong : 999992557
+2025-11-02 13:08:50 - Luong Nâng Cấp Item Cánh Thiên sứ 999992557
+2025-11-02 13:10:14 - luong : 999992308
+2025-11-02 13:11:12 - luong : 999992303
+2025-11-02 13:11:23 - luong : 999992298
+2025-11-02 13:11:34 - luong : 999992293
+2025-11-02 13:11:53 - luong : 999992288
+2025-11-02 13:12:07 - luong : 999992283
+2025-11-02 13:12:18 - luong : 999992278
+2025-11-02 13:12:29 - luong : 999992273
+2025-11-02 13:12:41 - luong : 999992268
+2025-11-02 13:12:56 - luong : 999992263
+2025-11-02 13:13:07 - luong : 999992258
+2025-11-02 13:13:23 - luong : 999992253
+2025-11-02 13:13:36 - luong : 999992248
+2025-11-02 13:13:51 - luong : 999992243
+2025-11-02 13:14:09 - luong : 999992238
+2025-11-02 13:14:31 - luong : 999992233
+2025-11-02 13:14:57 - luong : 999992228
+2025-11-02 13:15:13 - luong : 999992223
+2025-11-02 13:15:26 - luong : 999992218
+2025-11-02 13:15:38 - luong : 999992213
+2025-11-02 13:15:53 - luong : 999992208
+2025-11-02 13:16:06 - luong : 999992203
+2025-11-02 13:16:17 - luong : 999992198
+2025-11-02 13:16:32 - luong : 999992193
+2025-11-02 13:16:45 - luong : 999992188
+2025-11-02 13:17:04 - luong : 999992183
+2025-11-02 13:17:28 - luong : 999992178
+2025-11-02 13:17:42 - luong : 999992173
+2025-11-02 13:17:55 - luong : 999992168
+2025-11-02 13:18:09 - luong : 999992163
+2025-11-02 13:18:35 - luong : 999992158
+2025-11-02 13:18:55 - luong : 999992153
+2025-11-02 13:19:08 - luong : 999992148
+2025-11-02 13:19:25 - luong : 999992143
+2025-11-02 13:19:39 - luong : 999992138
+2025-11-02 13:19:58 - luong : 999992133
+2025-11-02 13:20:11 - luong : 999992128
+2025-11-02 13:20:22 - luong : 999992123
+2025-11-02 13:20:35 - luong : 999992118
+2025-11-02 13:20:47 - luong : 999992113
+2025-11-02 13:21:01 - luong : 999992108
+2025-11-02 13:21:14 - luong : 999992103
+2025-11-02 13:21:30 - luong : 999992098
+2025-11-02 13:21:41 - luong : 999992093
+2025-11-02 13:22:11 - luong : 999992088
+2025-11-02 13:22:24 - luong : 999992083
+2025-11-02 13:23:31 - luong : 999992033
+2025-11-02 13:25:42 - luong : 999991683
+2025-11-02 13:25:59 - luong : 999991183
+2025-11-02 13:30:12 - luong : 999991173
+2025-11-02 13:31:27 - luong : 999991168
+2025-11-02 13:32:19 - luong : 999991163
+2025-11-02 13:32:47 - luong : 999991158
+2025-11-02 13:33:03 - luong : 999991153
+2025-11-02 13:33:16 - luong : 999991148
+2025-11-02 13:33:27 - luong : 999991143
+2025-11-02 13:33:39 - luong : 999991138
+2025-11-02 13:33:52 - luong : 999991133
+2025-11-02 13:34:02 - luong : 999991128
+2025-11-02 13:34:13 - luong : 999991123
+2025-11-02 13:34:24 - luong : 999991118
+2025-11-02 13:34:38 - luong : 999991113
+2025-11-02 13:35:01 - luong : 999991108
+2025-11-02 13:35:14 - luong : 999991103
+2025-11-02 13:35:26 - luong : 999991098
+2025-11-02 13:35:38 - luong : 999991093
+2025-11-02 13:36:59 - xu load :972802420
+2025-11-02 13:36:59 - luong load :999991093
+2025-11-02 13:51:20 - xu load :972802420
+2025-11-02 13:51:20 - luong load :999991093
+2025-11-02 13:52:53 - xu load :972802420
+2025-11-02 13:52:53 - luong load :999991093
+2025-11-02 13:53:48 - luong : 999991080
+2025-11-02 13:53:48 - Luong Nâng Cấp Item Vương miện tinh anh 999991080
+2025-11-02 13:53:50 - luong : 999991067
+2025-11-02 13:53:50 - Luong Nâng Cấp Item Vương miện tinh anh 999991067
+2025-11-02 13:53:50 - luong : 999991054
+2025-11-02 13:53:50 - Luong Nâng Cấp Item Vương miện tinh anh 999991054
+2025-11-02 13:53:51 - luong : 999991041
+2025-11-02 13:53:51 - Luong Nâng Cấp Item Vương miện tinh anh 999991041
+2025-11-02 13:53:53 - luong : 999991020
+2025-11-02 13:53:53 - Luong Nâng Cấp Item Vương miện ảo diệu 999991020
+2025-11-02 13:53:53 - luong : 999990999
+2025-11-02 13:53:53 - Luong Nâng Cấp Item Vương miện ảo diệu 999990999
+2025-11-02 13:53:54 - luong : 999990978
+2025-11-02 13:53:54 - Luong Nâng Cấp Item Vương miện ảo diệu 999990978
+2025-11-02 13:53:54 - luong : 999990957
+2025-11-02 13:53:54 - Luong Nâng Cấp Item Vương miện ảo diệu 999990957
+2025-11-02 13:53:55 - luong : 999990936
+2025-11-02 13:53:55 - Luong Nâng Cấp Item Vương miện ảo diệu 999990936
+2025-11-02 13:53:56 - luong : 999990915
+2025-11-02 13:53:56 - Luong Nâng Cấp Item Vương miện ảo diệu 999990915
+2025-11-02 13:53:57 - luong : 999990894
+2025-11-02 13:53:57 - Luong Nâng Cấp Item Vương miện ảo diệu 999990894
+2025-11-02 13:53:57 - luong : 999990873
+2025-11-02 13:53:57 - Luong Nâng Cấp Item Vương miện ảo diệu 999990873
+2025-11-02 13:53:58 - luong : 999990852
+2025-11-02 13:53:58 - Luong Nâng Cấp Item Vương miện ảo diệu 999990852
+2025-11-02 13:53:58 - luong : 999990831
+2025-11-02 13:53:58 - Luong Nâng Cấp Item Vương miện ảo diệu 999990831
+2025-11-02 13:53:59 - luong : 999990810
+2025-11-02 13:53:59 - Luong Nâng Cấp Item Vương miện ảo diệu 999990810
+2025-11-02 13:53:59 - luong : 999990789
+2025-11-02 13:53:59 - Luong Nâng Cấp Item Vương miện ảo diệu 999990789
+2025-11-02 13:54:00 - luong : 999990768
+2025-11-02 13:54:00 - Luong Nâng Cấp Item Vương miện ảo diệu 999990768
+2025-11-02 13:54:01 - luong : 999990747
+2025-11-02 13:54:01 - Luong Nâng Cấp Item Vương miện ảo diệu 999990747
+2025-11-02 13:54:02 - luong : 999990726
+2025-11-02 13:54:02 - Luong Nâng Cấp Item Vương miện ảo diệu 999990726
+2025-11-02 13:54:03 - luong : 999990705
+2025-11-02 13:54:03 - Luong Nâng Cấp Item Vương miện ảo diệu 999990705
+2025-11-02 13:54:03 - luong : 999990684
+2025-11-02 13:54:03 - Luong Nâng Cấp Item Vương miện ảo diệu 999990684
+2025-11-02 13:54:04 - luong : 999990663
+2025-11-02 13:54:04 - Luong Nâng Cấp Item Vương miện ảo diệu 999990663
+2025-11-02 13:54:05 - luong : 999990642
+2025-11-02 13:54:05 - Luong Nâng Cấp Item Vương miện ảo diệu 999990642
+2025-11-02 13:54:05 - luong : 999990621
+2025-11-02 13:54:05 - Luong Nâng Cấp Item Vương miện ảo diệu 999990621
+2025-11-02 13:54:06 - luong : 999990600
+2025-11-02 13:54:06 - Luong Nâng Cấp Item Vương miện ảo diệu 999990600
+2025-11-02 13:54:06 - luong : 999990579
+2025-11-02 13:54:06 - Luong Nâng Cấp Item Vương miện ảo diệu 999990579
+2025-11-02 13:54:07 - luong : 999990558
+2025-11-02 13:54:07 - Luong Nâng Cấp Item Vương miện ảo diệu 999990558
+2025-11-02 13:54:10 - luong : 999990516
+2025-11-02 13:54:10 - Luong Nâng Cấp Item Vương miện huyền vũ 999990516
+2025-11-02 13:54:10 - luong : 999990474
+2025-11-02 13:54:10 - Luong Nâng Cấp Item Vương miện huyền vũ 999990474
+2025-11-02 13:54:11 - luong : 999990432
+2025-11-02 13:54:11 - Luong Nâng Cấp Item Vương miện huyền vũ 999990432
+2025-11-02 13:54:11 - luong : 999990390
+2025-11-02 13:54:11 - Luong Nâng Cấp Item Vương miện huyền vũ 999990390
+2025-11-02 13:54:12 - luong : 999990348
+2025-11-02 13:54:12 - Luong Nâng Cấp Item Vương miện huyền vũ 999990348
+2025-11-02 13:54:12 - luong : 999990306
+2025-11-02 13:54:12 - Luong Nâng Cấp Item Vương miện huyền vũ 999990306
+2025-11-02 13:54:13 - luong : 999990264
+2025-11-02 13:54:13 - Luong Nâng Cấp Item Vương miện huyền vũ 999990264
+2025-11-02 13:54:14 - luong : 999990222
+2025-11-02 13:54:14 - Luong Nâng Cấp Item Vương miện huyền vũ 999990222
+2025-11-02 13:54:14 - luong : 999990180
+2025-11-02 13:54:14 - Luong Nâng Cấp Item Vương miện huyền vũ 999990180
+2025-11-02 13:54:15 - luong : 999990138
+2025-11-02 13:54:15 - Luong Nâng Cấp Item Vương miện huyền vũ 999990138
+2025-11-02 13:54:15 - luong : 999990096
+2025-11-02 13:54:15 - Luong Nâng Cấp Item Vương miện huyền vũ 999990096
+2025-11-02 13:54:17 - luong : 999990054
+2025-11-02 13:54:17 - Luong Nâng Cấp Item Vương miện huyền vũ 999990054
+2025-11-02 13:54:17 - luong : 999990012
+2025-11-02 13:54:17 - Luong Nâng Cấp Item Vương miện huyền vũ 999990012
+2025-11-02 13:54:18 - luong : 999989970
+2025-11-02 13:54:18 - Luong Nâng Cấp Item Vương miện huyền vũ 999989970
+2025-11-02 13:54:18 - luong : 999989928
+2025-11-02 13:54:18 - Luong Nâng Cấp Item Vương miện huyền vũ 999989928
+2025-11-02 13:54:19 - luong : 999989886
+2025-11-02 13:54:19 - Luong Nâng Cấp Item Vương miện huyền vũ 999989886
+2025-11-02 13:54:19 - luong : 999989844
+2025-11-02 13:54:19 - Luong Nâng Cấp Item Vương miện huyền vũ 999989844
+2025-11-02 13:54:20 - luong : 999989802
+2025-11-02 13:54:20 - Luong Nâng Cấp Item Vương miện huyền vũ 999989802
+2025-11-02 13:54:21 - luong : 999989760
+2025-11-02 13:54:21 - Luong Nâng Cấp Item Vương miện huyền vũ 999989760
+2025-11-02 13:54:22 - luong : 999989718
+2025-11-02 13:54:22 - Luong Nâng Cấp Item Vương miện huyền vũ 999989718
+2025-11-02 13:54:22 - luong : 999989676
+2025-11-02 13:54:22 - Luong Nâng Cấp Item Vương miện huyền vũ 999989676
+2025-11-02 13:54:23 - luong : 999989634
+2025-11-02 13:54:23 - Luong Nâng Cấp Item Vương miện huyền vũ 999989634
+2025-11-02 13:54:24 - luong : 999989592
+2025-11-02 13:54:24 - Luong Nâng Cấp Item Vương miện huyền vũ 999989592
+2025-11-02 13:54:24 - luong : 999989550
+2025-11-02 13:54:24 - Luong Nâng Cấp Item Vương miện huyền vũ 999989550
+2025-11-02 13:54:25 - luong : 999989508
+2025-11-02 13:54:25 - Luong Nâng Cấp Item Vương miện huyền vũ 999989508
+2025-11-02 13:54:25 - luong : 999989466
+2025-11-02 13:54:25 - Luong Nâng Cấp Item Vương miện huyền vũ 999989466
+2025-11-02 13:54:26 - luong : 999989424
+2025-11-02 13:54:26 - Luong Nâng Cấp Item Vương miện huyền vũ 999989424
+2025-11-02 13:54:27 - luong : 999989382
+2025-11-02 13:54:27 - Luong Nâng Cấp Item Vương miện huyền vũ 999989382
+2025-11-02 13:54:27 - luong : 999989340
+2025-11-02 13:54:27 - Luong Nâng Cấp Item Vương miện huyền vũ 999989340
+2025-11-02 13:54:28 - luong : 999989298
+2025-11-02 13:54:28 - Luong Nâng Cấp Item Vương miện huyền vũ 999989298
+2025-11-02 13:54:28 - luong : 999989256
+2025-11-02 13:54:28 - Luong Nâng Cấp Item Vương miện huyền vũ 999989256
+2025-11-02 13:54:29 - luong : 999989214
+2025-11-02 13:54:29 - Luong Nâng Cấp Item Vương miện huyền vũ 999989214
+2025-11-02 13:54:30 - luong : 999989172
+2025-11-02 13:54:30 - Luong Nâng Cấp Item Vương miện huyền vũ 999989172
+2025-11-02 13:54:30 - luong : 999989130
+2025-11-02 13:54:30 - Luong Nâng Cấp Item Vương miện huyền vũ 999989130
+2025-11-02 13:54:31 - luong : 999989088
+2025-11-02 13:54:31 - Luong Nâng Cấp Item Vương miện huyền vũ 999989088
+2025-11-02 13:54:31 - luong : 999989046
+2025-11-02 13:54:31 - Luong Nâng Cấp Item Vương miện huyền vũ 999989046
+2025-11-02 13:54:32 - luong : 999989004
+2025-11-02 13:54:32 - Luong Nâng Cấp Item Vương miện huyền vũ 999989004
+2025-11-02 13:54:32 - luong : 999988962
+2025-11-02 13:54:32 - Luong Nâng Cấp Item Vương miện huyền vũ 999988962
+2025-11-02 13:54:33 - luong : 999988920
+2025-11-02 13:54:33 - Luong Nâng Cấp Item Vương miện huyền vũ 999988920
+2025-11-02 13:54:34 - luong : 999988878
+2025-11-02 13:54:34 - Luong Nâng Cấp Item Vương miện huyền vũ 999988878
+2025-11-02 13:54:34 - luong : 999988836
+2025-11-02 13:54:34 - Luong Nâng Cấp Item Vương miện huyền vũ 999988836
+2025-11-02 13:54:35 - luong : 999988794
+2025-11-02 13:54:35 - Luong Nâng Cấp Item Vương miện huyền vũ 999988794
+2025-11-02 13:54:35 - luong : 999988752
+2025-11-02 13:54:35 - Luong Nâng Cấp Item Vương miện huyền vũ 999988752
+2025-11-02 13:54:36 - luong : 999988710
+2025-11-02 13:54:36 - Luong Nâng Cấp Item Vương miện huyền vũ 999988710
+2025-11-02 13:54:36 - luong : 999988668
+2025-11-02 13:54:36 - Luong Nâng Cấp Item Vương miện huyền vũ 999988668
+2025-11-02 13:54:37 - luong : 999988626
+2025-11-02 13:54:37 - Luong Nâng Cấp Item Vương miện huyền vũ 999988626
+2025-11-02 13:54:38 - luong : 999988584
+2025-11-02 13:54:38 - Luong Nâng Cấp Item Vương miện huyền vũ 999988584
+2025-11-02 13:54:38 - luong : 999988542
+2025-11-02 13:54:38 - Luong Nâng Cấp Item Vương miện huyền vũ 999988542
+2025-11-02 13:54:39 - luong : 999988500
+2025-11-02 13:54:39 - Luong Nâng Cấp Item Vương miện huyền vũ 999988500
+2025-11-02 13:54:39 - luong : 999988458
+2025-11-02 13:54:39 - Luong Nâng Cấp Item Vương miện huyền vũ 999988458
+2025-11-02 13:54:40 - luong : 999988416
+2025-11-02 13:54:40 - Luong Nâng Cấp Item Vương miện huyền vũ 999988416
+2025-11-02 13:54:41 - luong : 999988374
+2025-11-02 13:54:41 - Luong Nâng Cấp Item Vương miện huyền vũ 999988374
+2025-11-02 13:55:09 - luong : 999988335
+2025-11-02 13:55:09 - Luong Nâng Cấp Item Napoleon 999988335
+2025-11-02 13:55:13 - luong : 999988296
+2025-11-02 13:55:13 - Luong Nâng Cấp Item Napoleon 999988296
+2025-11-02 13:55:14 - luong : 999988257
+2025-11-02 13:55:14 - Luong Nâng Cấp Item Napoleon 999988257
+2025-11-02 13:55:15 - luong : 999988218
+2025-11-02 13:55:15 - Luong Nâng Cấp Item Napoleon 999988218
+2025-11-02 13:55:15 - luong : 999988179
+2025-11-02 13:55:15 - Luong Nâng Cấp Item Napoleon 999988179
+2025-11-02 13:55:16 - luong : 999988140
+2025-11-02 13:55:16 - Luong Nâng Cấp Item Napoleon 999988140
+2025-11-02 13:55:16 - luong : 999988101
+2025-11-02 13:55:16 - Luong Nâng Cấp Item Napoleon 999988101
+2025-11-02 13:55:17 - luong : 999988062
+2025-11-02 13:55:17 - Luong Nâng Cấp Item Napoleon 999988062
+2025-11-02 13:55:17 - luong : 999988023
+2025-11-02 13:55:17 - Luong Nâng Cấp Item Napoleon 999988023
+2025-11-02 13:55:18 - luong : 999987984
+2025-11-02 13:55:18 - Luong Nâng Cấp Item Napoleon 999987984
+2025-11-02 13:55:18 - luong : 999987945
+2025-11-02 13:55:18 - Luong Nâng Cấp Item Napoleon 999987945
+2025-11-02 13:55:19 - luong : 999987906
+2025-11-02 13:55:19 - Luong Nâng Cấp Item Napoleon 999987906
+2025-11-02 13:55:19 - luong : 999987867
+2025-11-02 13:55:19 - Luong Nâng Cấp Item Napoleon 999987867
+2025-11-02 13:55:20 - luong : 999987828
+2025-11-02 13:55:20 - Luong Nâng Cấp Item Napoleon 999987828
+2025-11-02 13:55:20 - luong : 999987789
+2025-11-02 13:55:20 - Luong Nâng Cấp Item Napoleon 999987789
+2025-11-02 13:55:21 - luong : 999987750
+2025-11-02 13:55:21 - Luong Nâng Cấp Item Napoleon 999987750
+2025-11-02 13:55:21 - luong : 999987711
+2025-11-02 13:55:21 - Luong Nâng Cấp Item Napoleon 999987711
+2025-11-02 13:55:22 - luong : 999987672
+2025-11-02 13:55:22 - Luong Nâng Cấp Item Napoleon 999987672
+2025-11-02 13:55:22 - luong : 999987633
+2025-11-02 13:55:22 - Luong Nâng Cấp Item Napoleon 999987633
+2025-11-02 13:55:23 - luong : 999987594
+2025-11-02 13:55:23 - Luong Nâng Cấp Item Napoleon 999987594
+2025-11-02 13:55:23 - luong : 999987555
+2025-11-02 13:55:23 - Luong Nâng Cấp Item Napoleon 999987555
+2025-11-02 13:55:24 - luong : 999987516
+2025-11-02 13:55:24 - Luong Nâng Cấp Item Napoleon 999987516
+2025-11-02 13:55:24 - luong : 999987477
+2025-11-02 13:55:24 - Luong Nâng Cấp Item Napoleon 999987477
+2025-11-02 13:55:25 - luong : 999987438
+2025-11-02 13:55:25 - Luong Nâng Cấp Item Napoleon 999987438
+2025-11-02 13:55:25 - luong : 999987399
+2025-11-02 13:55:25 - Luong Nâng Cấp Item Napoleon 999987399
+2025-11-02 13:56:05 - luong : 999987376
+2025-11-02 13:56:05 - Luong Nâng Cấp Item Cung xanh màu nhiệm 999987376
+2025-11-02 13:56:05 - luong : 999987353
+2025-11-02 13:56:05 - Luong Nâng Cấp Item Cung xanh màu nhiệm 999987353
+2025-11-02 13:56:06 - luong : 999987330
+2025-11-02 13:56:06 - Luong Nâng Cấp Item Cung xanh màu nhiệm 999987330
+2025-11-02 13:56:07 - luong : 999987307
+2025-11-02 13:56:07 - Luong Nâng Cấp Item Cung xanh màu nhiệm 999987307
+2025-11-02 13:56:07 - luong : 999987284
+2025-11-02 13:56:07 - Luong Nâng Cấp Item Cung xanh màu nhiệm 999987284
+2025-11-02 13:56:11 - luong : 999987240
+2025-11-02 13:56:11 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987240
+2025-11-02 13:56:11 - luong : 999987196
+2025-11-02 13:56:11 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987196
+2025-11-02 13:56:12 - luong : 999987152
+2025-11-02 13:56:12 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987152
+2025-11-02 13:56:13 - luong : 999987108
+2025-11-02 13:56:13 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987108
+2025-11-02 13:56:13 - luong : 999987064
+2025-11-02 13:56:13 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987064
+2025-11-02 13:56:14 - luong : 999987020
+2025-11-02 13:56:14 - Luong Nâng Cấp Item Cung Xanh thần thoại 999987020
+2025-11-02 13:56:18 - luong : 999986976
+2025-11-02 13:56:18 - Luong Nâng Cấp Item Cung Xanh thần thoại 999986976
+2025-11-02 13:56:19 - luong : 999986932
+2025-11-02 13:56:19 - Luong Nâng Cấp Item Cung Xanh thần thoại 999986932
+2025-11-02 13:56:19 - luong : 999986888
+2025-11-02 13:56:19 - Luong Nâng Cấp Item Cung Xanh thần thoại 999986888
+2025-11-02 13:56:20 - luong : 999986844
+2025-11-02 13:56:20 - Luong Nâng Cấp Item Cung Xanh thần thoại 999986844
+2025-11-02 13:56:20 - luong : 999986800
+2025-11-02 13:56:20 - Luong Nâng Cấp Item Cung Xanh thần thoại 999986800
+2025-11-02 14:02:56 - xu load :972765920
+2025-11-02 14:02:56 - luong load :999986800
+2025-11-02 14:41:58 - addItemToChests error 2 Item Thẻ VIP(7 ngày)
+2025-11-02 14:41:58 - Thẻ VIP(7 ngày)
+2025-11-02 14:43:28 - ad cuoc 10000000 Xu vào Tài.
+2025-11-02 14:43:39 - Rất tiếc, ad, bạn đã thua cược. 1, 4, 2 7 Xỉu
+2025-11-02 14:43:39 - tiền XU tx:962905930Lượng tx999986800
+2025-11-02 14:45:47 - FindItemInChests bug 2 Item Thẻ VIP(7 ngày)
+2025-11-02 14:47:07 - FindItemInChests bug 2 Item Thẻ VIP(7 ngày)
+2025-11-02 14:47:07 - FindItemInChests bug 2 Item Thẻ VIP(7 ngày)
+2025-11-02 14:47:07 - removeItem error 2 Item Thẻ VIP(7 ngày)
+2025-11-02 15:26:25 - xu load :962905930
+2025-11-02 15:26:25 - luong load :999986800
+2025-11-02 15:28:42 - ad cuoc 50000000 Xu vào Tài.
+2025-11-02 15:29:17 - Chúc mừng ad! Bạn đã thắng cược và nhận được 95000000 Xu. 3, 3, 5 11 Tài
+2025-11-02 15:29:17 - tiền XU tx:1007905930Lượng tx999986800
